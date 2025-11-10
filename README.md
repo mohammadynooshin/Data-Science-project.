@@ -1,2 +1,3 @@
-# Data-Science-project.
-Data Science project
+Il dataset "Access to electricity" mostra la percentuale della popolazione che ha accesso all’elettricità in diversi paesi del mondo. Ogni riga rappresenta un paese e le colonne contengono i dati dal 2012 al 2016. Inoltre, è presente una colonna che indica il continente di appartenenza di ogni paese. I dati provengono dalla Banca Mondiale (World Bank) e sono stati raccolti per analizzare come cambia l’accesso all’energia nel tempo.
+
+Questo dataset è utile per capire le differenze tra i vari continenti e per vedere quali paesi hanno migliorato o peggiorato il loro accesso all’elettricità. Con queste informazioni possiamo osservare le disuguaglianze globali e riflettere sull’importanza dell’obiettivo di sviluppo sostenibile numero 7: garantire energia pulita e accessibile per tutti.
